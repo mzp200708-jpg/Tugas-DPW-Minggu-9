@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontak - Amba Cafe Shop</title>
+
+    <link rel="stylesheet" href="kontak.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:,">
+  </head>
+
+  <body>
+    <video class="bg-video bg-utama" autoplay muted loop playsinline></video>
+    <div class="page-wrapper">
+      <!-- NAVBAR -->
+      <header class="contact-header">
+        <nav class="contact-nav">
+          <a href="index.html">Beranda</a>
+          <a href="katalog.html">Katalog</a>
+          <a href="produk.html">Produk</a>
+          <a href="tentang.html">Tentang</a>
+        </nav>
+      </header>
+
+      <!-- KONTEN UTAMA -->
+      <main class="contact-container">
+        <section class="contact-heading">
+          <span class="contact-badge">Kami Siap Membantu</span>
+          <h1>Hubungi Kami</h1>
+          <p>
+            Punya pertanyaan, saran, atau ingin mengetahui lebih lanjut tentang
+            Amba Cafe Shop? Jangan ragu untuk menghubungi kami!
+          </p>
+        </section>
+
+        <section class="contact-content">
+          <!-- INFORMASI KONTAK -->
+          <div class="contact-info">
+            <h2>Informasi Kontak</h2>
+            <p>Temukan informasi untuk menghubungi kami.</p>
+
+            <div class="info-item">
+              <span>📍</span>
+              <div>
+                <h3>Alamat</h3>
+                <p>Jln.Rusdiono Priyotanpobusono, ngawiland</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span>📞</span>
+              <div>
+                <h3>Telepon</h3>
+                <p>0811 900 1234</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span>✉️</span>
+              <div>
+                <h3>Email</h3>
+                <p>Ambacafeshop@gmail.com</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span>🕒</span>
+              <div>
+                <h3>Jam Operasional</h3>
+                <p>Senin - sabtu</p>
+                <p>10:00-22:00</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FORM PESAN -->
+          <div class="contact-form">
+            <h2>Kirim Pesan</h2>
+            <p>Kami ingin mendengar pendapatmu!</p>
+
+            <form id="contactForm">
+              <label for="nama">Nama Lengkap</label>
+              <input
+                type="text"
+                id="nama"
+                name="nama"
+                placeholder="Masukkan nama kamu"
+                required
+              />
+
+              <label for="email">Alamat Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="contoh@email.com"
+                required
+              />
+
+              <label for="subjek">Subjek</label>
+              <input
+                type="text"
+                id="subjek"
+                name="subjek"
+                placeholder="Subjek pesan"
+                required
+              />
+
+              <label for="pesan">Pesan</label>
+              <textarea
+                id="pesan"
+                name="pesan"
+                rows="5"
+                placeholder="Tuliskan pesan kamu..."
+                required
+              ></textarea>
+
+              <button type="submit" class="contact-button">Kirim Pesan</button>
+            </form>
+          </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="contact-cta">
+          <h2>Terima Kasih Telah Mengunjungi Kami!</h2>
+          <p>
+            Nikmati berbagai pilihan makanan dan minuman dari Amba Cafe Shop.
+          </p>
+          <a href="katalog.html">Lihat Katalog</a>
+        </section>
+      </main>
+
+      <!-- FOOTER -->
+      <footer class="contact-footer">
+        <p>&copy; 2026 Amba Cafe Shop. All Rights Reserved.</p>
+      </footer>
+    </div>
+
+    <script>
+      const daftarVideo = [
+        "femme soule 1.mp4",
+        "femme soule 2.mp4",
+        "femme soule 3.mp4",
+      ];
+      const video = document.querySelector(".bg-utama");
+
+      function gantiVideo() {
+        let giliran = Number(localStorage.getItem("giliranBg")) || 0;
+        giliran = giliran % daftarVideo.length;
+
+        video.src = daftarVideo[giliran];
+        video.muted = true;
+        video.play().catch(() => {});
+
+        localStorage.setItem("giliranBg", giliran + 1);
+      }
+
+      // jalan saat halaman dibuka, termasuk lewat tombol Back
+      window.addEventListener("pageshow", gantiVideo);
+    </script>
+    <script src="kontak.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="custom-cursor/cursor-v3.js"></script>
+  </body>
+</html>

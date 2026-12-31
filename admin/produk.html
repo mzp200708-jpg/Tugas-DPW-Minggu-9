@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produk Admin - Amba Cafe</title>
+    <link rel="stylesheet" href="produk.css">
+    <link rel="icon" href="data:,">
+</head>
+<body>
+    <aside class="sidebar">
+        <h2>Amba Cafe</h2>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="produk.html" class="aktif">Produk</a>
+            <a href="tambah-produk.html">Tambah Produk</a>
+            <a href="edit-produk.html">Edit Produk</a>
+            <a href="login.html">Keluar</a>
+        </nav>
+    </aside>
+
+    <main id="konten-utama">
+        <article>
+            <h2>Semua Menu</h2>
+        </article>
+    </main>
+
+    <!-- TABEL PRODUK (checklist: tabel + badge status + tombol aksi) -->
+        <!-- TABEL PRODUK (checklist: tabel + badge status + tombol aksi) -->
+    <section class="tabel-produk">
+        <table>
+            <caption>Daftar Produk</caption>
+            <thead>
+                <tr>
+                    <th scope="col">No</th>
+                    <th scope="col">Produk</th>
+                    <th scope="col">Kategori</th>
+                    <th scope="col">Harga</th>
+                    <th scope="col">Status</th>
+                    <th scope="col">Aksi</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- MINUMAN -->
+                <tr>
+                    <td>1</td>
+                    <td>Latte</td>
+                    <td>Minuman</td>
+                    <td>Rp 25.000</td>
+                    <td><span class="badge tersedia">Tersedia</span></td>
+                    <td>
+                        <div class="aksi">
+                            <a class="btn-lihat" href="../detail-produk.html">Lihat</a>
+                            <a class="btn-edit" href="edit-produk.html">Edit</a>
+                            <button type="button" class="btn-hapus">Hapus</button>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Americano</td>
+                    <td>Minuman</td>
+                    <td>Rp 17.000</td>
+                    <td><span class="badge tersedia">Tersedia</span></td>
+                    <td>
+                        <div class="aksi">
+                            <a class="btn-lihat" href="../detail-produk.html">Lihat</a>
+                            <a class="btn-edit" href="edit-produk.html">Edit</a>
+                            <button type="button" class="btn-hapus">Hapus</button>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Luwak Coffee</td>
+                    <td>Minuman</td>
+                    <td>Rp 23.000</td>
+                    <td><span class="badge habis">Habis</span></td>
+                    <td>
+                        <div class="aksi">
+                            <a class="btn-lihat" href="../detail-produk.html">Lihat</a>
+                            <a class="btn-edit" href="edit-produk.html">Edit</a>
+                            <button type="button" class="btn-hapus">Hapus</button>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Espresso</td>
+                    <td>Minuman</td>
+                    <td>Rp 17.000</td>
+                    <td><span class="badge tersedia">Tersedia</span></td>
+                    <td>
+                        <div class="aksi">
+                            <a class="btn-lihat" href="../detail-produk.html">Lihat</a>
+                            <a class="btn-edit" href="edit-produk.html">Edit</a>
+                            <button type="button" class="btn-hapus">Hapus</button>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Arabica Coffee</td>
+                    <td>Minuman</td>
+                    <td>Rp 15.000</td>
+                    <td><span class="badge tersedia">Tersedia</span></td>
+                    <td>
+                        <div class="aksi">
+                            <a class="btn-lihat" href="../detail-produk.html">Lihat</a>
+                            <a class="btn-edit" href="edit-produk.html">Edit</a>
+                            <button type="button" class="btn-hapus">Hapus</button>
+                        </div>
+                    </td>
+                </tr>
+
+                <!-- MAKANAN -->
+                <tr>
+                    <td>6</td>
+                    <td>Beef Yoshinoya Rice</td>
+                    <td>Makanan</td>
+                    <td>Rp 32.000</td>
+                    <td><span class="badge tersedia">Tersedia</span></td>
+                    <td>
+                        <div class="aksi">
+                            <a class="btn-lihat" href="../detail-produk.html">Lihat</a>
+                            <a class="btn-edit" href="edit-produk.html">Edit</a>
+                            <button type="button" class="btn-hapus">Hapus</button>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>Chicken Katsu With Curry</td>
+                    <td>Makanan</td>
+                    <td>Rp 25.000</td>
+                    <td><span class="badge tersedia">Tersedia</span></td>
+                    <td>
+                        <div class="aksi">
+                            <a class="btn-lihat" href="../detail-produk.html">Lihat</a>
+                            <a class="btn-edit" href="edit-produk.html">Edit</a>
+                            <button type="button" class="btn-hapus">Hapus</button>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>Fried Rice</td>
+                    <td>Makanan</td>
+                    <td>Rp 18.000</td>
+                    <td><span class="badge tersedia">Tersedia</span></td>
+                    <td>
+                        <div class="aksi">
+                            <a class="btn-lihat" href="../detail-produk.html">Lihat</a>
+                            <a class="btn-edit" href="edit-produk.html">Edit</a>
+                            <button type="button" class="btn-hapus">Hapus</button>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td>Mac n' Cheese</td>
+                    <td>Makanan</td>
+                    <td>Rp 28.000</td>
+                    <td><span class="badge tersedia">Tersedia</span></td>
+                    <td>
+                        <div class="aksi">
+                            <a class="btn-lihat" href="../detail-produk.html">Lihat</a>
+                            <a class="btn-edit" href="edit-produk.html">Edit</a>
+                            <button type="button" class="btn-hapus">Hapus</button>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td>French Fries</td>
+                    <td>Makanan</td>
+                    <td>Rp 14.000</td>
+                    <td><span class="badge tersedia">Tersedia</span></td>
+                    <td>
+                        <div class="aksi">
+                            <a class="btn-lihat" href="../detail-produk.html">Lihat</a>
+                            <a class="btn-edit" href="edit-produk.html">Edit</a>
+                            <button type="button" class="btn-hapus">Hapus</button>
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- KARTU PRODUK LAMA — tetap seperti punyamu -->
+    <div class="menu">
+        <article class="item">
+           <a href="detail-produk.html">
+              <img src="https://www.brighteyedbaker.com/wp-content/uploads/2024/07/Dulce-de-Leche-Latte-Recipe.jpg" alt="Latte">
+           </a>
+          <div class="item-info">
+            <span class="badge-produk">BEST SELLER</span>
+              <h3>Latte</h3>
+              <p>Smooth, Creamy & Comforting. Nikmati perpaduan espresso yang kaya rasa dengan susu lembut dan creamy dalam setiap tegukan...</p>
+            <p class="harga">Rp 25.000</p>
+          </div>
+        </article>
+
+        <article class="item">
+          <a href="detail-produk.html">
+            <img src="https://images.alodokter.com/dk0z4ums3/image/upload/v1727686091/attached_image/americano-kenali-manfaat-dan-efek-sampingnya.jpg" alt="Americano">
+          </a>
+          <div class="item-info">
+              <h3>Americano</h3>
+              <p>Bold, Clean & Refreshing. Untuk pencinta kopi dengan karakter autentik...</p>
+              <p class="harga">Rp 17.000</p>
+          </div>
+        </article>
+
+        <article class="item">
+          <a href="detail-produk.html">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2023/10/355648432/ZS/LP/XZ/26832777/luwak-coffee.jpg" alt="Luwak Coffee">
+          </a>
+          <div class="item-info">
+              <h3>Luwak Coffee</h3>
+              <p>Distinctive, Aromatic & Special. Rasakan pengalaman menikmati kopi luwak dengan aroma khas...</p>
+              <p class="harga">Rp 23.000</p>
+          </div>
+        </article>
+
+        <article class="item">
+          <a href="detail-produk.html">
+            <img src="https://villacafe.com.br/blog/wp-content/uploads/2016/03/villa-cafe-gourmet-para-site.jpg" alt="Espresso">
+          </a>
+          <div class="item-info">
+            <h3>Espresso</h3>
+            <p>Intense, Rich & Authentic. Kecil dalam ukuran, kuat dalam karakter...</p>
+            <p class="harga">Rp 17.000</p>
+          </div>
+        </article>
+
+        <article class="item">
+          <a href="detail-produk.html">
+          <img src="https://i.pinimg.com/736x/79/4f/6c/794f6c3e6491ab9ed80cb95104386587.jpg" alt="Arabica Coffee">
+          </a>
+          <div class="item-info">
+            <h3>Arabica Coffee</h3>
+            <p>Aromatic, Delicate & Flavorful. Jelajahi karakter kopi Arabika dengan aroma memikat...</p>
+            <p class="harga">Rp 15.000</p>
+          </div>
+        </article>
+
+        <article class="item">
+          <a href="detail-produk.html">
+          <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkbBfGxv5oKb3z4kKoMQrbVluHcBoAy873UPg3tx_rtr1jtrnGgTIgBmCoj_7CblTyKtHg683JDVN4ZgsWj4PNoVOf0f2rbDpeRHYfQswPJ3e0jATBS7dji_0OCyrX5wPJIqTIKEN6NYJz/s1600/Yoshinoya-Japanese-beef-rice-bowl-with-onsen-egg_2657.jpg" alt="Beef Yoshinoya Rice">
+          </a>
+          <div class="item-info">
+            <span class="badge-produk">BEST SELLER</span>
+            <h3>Beef Yoshinoya Rice</h3>
+            <p>Savory, Tender & Satisfying. Nikmati irisan daging sapi di atas nasi hangat...</p>
+            <p class="harga">Rp 32.000</p>
+          </div>
+        </article>
+
+        <article class="item">
+          <a href="detail-produk.html">
+            <img src="https://tildaricelive.s3.eu-central-1.amazonaws.com/wp-content/uploads/2021/06/22092411/Chicken-Katsu-Curry.jpg" alt="Chicken Katsu with Curry">
+          </a>
+          <div class="item-info">
+            <h3>Chicken Katsu with Curry</h3>
+            <p>Crispy, Golden & Flavorful. Ayam berbalut tepung renyah bertemu saus kari...</p>
+            <p class="harga">Rp 25.000</p>
+          </div>
+        </article>
+
+        <article class="item">
+          <a href="detail-produk.html">
+            <img src="https://assets.unileversolutions.com/recipes-v2/258052.jpg" alt="Fried Rice">
+          </a>
+          <div class="item-info">
+            <h3>Fried Rice</h3>
+            <p>Classic, Savory & Comforting. Hidangan favorit yang selalu punya tempat di hati...</p>
+            <p class="harga">Rp 18.000</p>
+          </div>
+        </article>
+
+        <article class="item">
+          <a href="detail-produk.html">
+            <img src="https://iamafoodblog.b-cdn.net/wp-content/uploads/2025/02/tini-mac-cheese-4894w.jpg" alt="Mac n' Cheese">
+          </a>
+          <div class="item-info">
+            <h3>Mac n' Cheese</h3>
+            <p>Creamy, Cheesy & Indulgent. Manjakan diri dengan makaroni lembut berpadu saus keju...</p>
+            <p class="harga">Rp 28.000</p>
+          </div>
+        </article>
+
+        <article class="item">
+          <a href="detail-produk.html">
+            <img src="https://images.themodernproper.com/production/posts/2022/Homemade-French-Fries_8.jpg?w=960&h=960&q=82&fm=jpg&fit=crop&dm=1662474181&s=50bccc38a736ef0e0a6e261ad23378f4" alt="French Fries">
+          </a>
+          <div class="item-info">
+            <h3>French Fries</h3>
+            <p>Golden, Crispy & Addictive. Kentang goreng keemasan dengan tekstur renyah...</p>
+            <p class="harga">Rp 14.000</p>
+          </div>
+        </article>
+    </div>
+
+<script>
+  document.querySelectorAll(".item").forEach((item, index) => {
+    item.querySelector(".item-info").insertAdjacentHTML("beforeend", `
+      <span class="badge ${index === 2 ? 'habis' : 'tersedia'}">${index === 2 ? 'Habis' : 'Tersedia'}</span>
+      <div class="aksi">
+        <a class="btn-lihat" href="../detail-produk.html">Lihat</a>
+        <a class="btn-edit" href="edit-produk.html">Edit</a>
+        <button type="button" class="btn-hapus">Hapus</button>
+      </div>
+    `);
+  });
+</script>
+<script src="../assets/js/admin.js"></script>
+<script src="../assets/js/main.js"></script>
+<script src="../custom-cursor/cursor-v3.js"></script>
+</body>
+</html>
